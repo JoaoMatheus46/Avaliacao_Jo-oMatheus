@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(135deg, rgb(181, 181, 190), black);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    height: 300px;
+    width: 200px;
+}
+
+.container{
+    background-color: aliceblue;
+    width: 500px;
+    border-radius: 10px;
+    box-shadow: 13px 3px 14px 2px #524352;
+    padding: 25px;
+}
+
+
+
